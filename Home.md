@@ -45,7 +45,13 @@ public class Tugas1_RumusSegitiga {
 
 
 ```
-
+| Struktur | Keterangan |
+|:----:|:----|
+|``int alas, tinggi; ``| Mendeklarasikan variable alas dan ditinggi untuk mendapatkan nilai inputan dari user|
+|``limasSegitiga hitung = new limasSegitiga();``|Deklarasi Object untuk bisa terhubung ke class Segitigas|
+|||
+|||
+|||
 
 
 ### file Segitiga.java
